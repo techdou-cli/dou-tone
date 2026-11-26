@@ -51,6 +51,7 @@ description: "按豆哥文风审阅、润色、改写中文及中英混排正文
 | 软件、Agent、AI 系统、产品需求、部署说明与技术方案 | [project-writing](references/project-writing.md) |
 | 日常草稿、想法与短说明 | [daily-writing](references/daily-writing.md) |
 | 博客、公众号、简介、项目介绍类 README、社交内容 | [personal-writing](references/personal-writing.md) |
+| 整章论文、开题报告、整章教材或多轮修改长文的终审一致性清扫 | [long-doc-sweep](references/long-doc-sweep.md) |
 
 按实际读者和交付形式路由，不只匹配“科研”“教学”等主题词。科研讲义以讲义为主，必要时加学术参考；科研 PPT 以学术为主，必要时加 PPT 参考。教案中的教师活动用教学参考，学生独立阅读的说明用讲义参考。
 
